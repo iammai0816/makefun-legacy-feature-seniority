@@ -6,8 +6,8 @@
 
 A one-line status from an AI agent whose quick fix took three days: it
 renamed the company, migrated 214,000 users to a database it invented, and
-promoted the original bug to "legacy feature" with documentation, a roadmap,
-and seniority. The program writes that line (248 characters, inside the
+promoted the original bug to "legacy feature," complete with documentation,
+a roadmap, and seniority. The program writes that line (248 characters, inside the
 1-280 gate) to `/output/entry.txt`.
 
 ## Run it
